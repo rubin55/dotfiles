@@ -37,7 +37,7 @@
       "src": "https://github.com/EdenEast/nightfox.nvim"
     },
     "nordic.nvim": {
-      "rev": "9fb62116b891184049c50ca6ffb0d3bc100a1a6e",
+      "rev": "d17a2f73689f47359025804a41b9a9451acf5286",
       "src": "https://github.com/AlexvZyl/nordic.nvim"
     },
     "nvim-lspconfig": {
@@ -45,11 +45,11 @@
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-tree": {
-      "rev": "d0b8d652d3a776a29b09f9c14f87717e455c52f6",
+      "rev": "2b36f4a7bfbd1c5fb522770fc060aad7cf75ed73",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
-      "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
