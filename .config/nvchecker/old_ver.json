@@ -1,16 +1,19 @@
 {
   "version": 2,
   "data": {
+    "ares-commander": {
+      "version": "2027.2.1.3142"
+    },
     "cdesktopenv": {
       "version": "2.5.3",
       "gitref": "refs/tags/2.5.3",
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.64",
-      "gitref": "refs/tags/v0.7.64",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.64",
-      "creation_time": "2026-11-26T03:15:28Z"
+      "version": "v0.7.66",
+      "gitref": "refs/tags/v0.7.66",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.66",
+      "creation_time": "2026-11-27T12:37:06Z"
     },
     "ctranslate2": {
       "version": "v4.9.1",
@@ -85,11 +88,11 @@
       "creation_time": "2022-03-14T05:38:50Z"
     },
     "maki": {
-      "version": "v0.7.3",
-      "gitref": "refs/tags/v0.7.3",
-      "revision": "e5ae88506e698bfe08898c62cdae56ac954710a8",
-      "url": "https://github.com/tontinton/maki/releases/tag/v0.7.3",
-      "revision_creation_time": "2026-11-19T22:39:41Z"
+      "version": "v0.7.4",
+      "gitref": "refs/tags/v0.7.4",
+      "revision": "56df5dbb76eda44e389b6cc9c199cbd66830697f",
+      "url": "https://github.com/tontinton/maki/releases/tag/v0.7.4",
+      "revision_creation_time": "2026-11-27T12:57:32Z"
     },
     "marksman": {
       "version": "2026-02-08",
@@ -253,6 +256,15 @@
       "revision": "68101d3abda149e27475fc16525ed09da67c8f2a",
       "url": "https://github.com/sveltejs/language-tools/releases/tag/svelte-language-server@0.18.6",
       "revision_creation_time": "2026-11-01T18:03:06Z"
+    },
+    "tvpaint-professional": {
+      "version": "12.1.1"
+    },
+    "vbcc": {
+      "version": "20260111"
+    },
+    "wibu-codemeter": {
+      "version": "9.10.8178.501"
     },
     "winexe": {
       "version": "4.25.1"

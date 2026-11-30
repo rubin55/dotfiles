@@ -4,6 +4,11 @@ keyfile = "keys.toml"
 oldver = "old_ver.json"
 newver = "new_ver.json"
 
+[ares-commander]
+source = "regex"
+url = "https://www.graebert.com/cad-software/download/ares-commander/"
+regex = "SP[0-9.]+ (\\d{4}\\.\\d+\\.\\d+\\.\\d+)"
+
 [cdesktopenv]
 source = "git"
 git = "https://git.code.sf.net/p/cdesktopenv/code"
@@ -241,6 +246,30 @@ use_latest_release = "true"
 source = "github"
 github = "sveltejs/language-tools"
 use_latest_tag = "true"
+
+[tvpaint-professional]
+source = "regex"
+url = "https://tvpaint.com/en/news"
+regex = "TVPaint Animation (\\d+\\.\\d+\\.\\d+)"
+
+# Unversioned tarball; report its Last-Modified date as YYYYMMDD.
+[vbcc]
+source = "cmd"
+cmd = """
+curl -fsSI http://www.ibaug.de/vbcc/vbcc.tar.gz | tr -d '\\r' |
+sed -n 's/^last-modified: //Ip' | date -u -f - +%Y%m%d
+"""
+
+[wibu-codemeter]
+source = "cmd"
+cmd = '''
+u=https://www.wibu.com/support/user/user-software
+id=$(curl -fsSL $u.html | tr -d '\n' |
+  grep -oE 'Linux 64-bit DEB Package">[[:space:]]*<option value="[0-9]+' |
+  head -1 | grep -oE '[0-9]+$')
+curl -fsSI "$u/file/download/$id.html?tx_wibudownloads_downloadlist%5BdirectDownload%5D=directDownload&tx_wibudownloads_downloadlist%5BuseAwsS3%5D=0&cHash=8dba7ab094dec6267346f04fce2a2bcd" |
+  sed -nE 's/.*filename="codemeter_([0-9.]+)_amd64\.deb".*/\1/p'
+'''
 
 [winexe]
 source = "pacman"
