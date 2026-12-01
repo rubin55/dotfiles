@@ -46,7 +46,7 @@ export LESS_TERMCAP_se=$'\e[0m'
 export XZ_DEFAULTS="-T 0"
 
 # Zettelkasten notebook directory.
-export ZK_NOTEBOOK_DIR="$HOME/Documents/Rubin/Notes"
+export ZK_NOTEBOOK_DIR="$HOME/Source/Rubin/website/src/content"
 
 # If we have git and git-prompt.sh somewhere, source git-prompt.sh.
 if path.which git,git-prompt.sh; then

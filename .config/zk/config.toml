@@ -1,5 +1,5 @@
 [notebook]
-dir = "~/Documents/Rubin/Notes"
+dir = "~/Source/Rubin/website/src/content"
 
 [note]
 filename = "{{slug title}}"
