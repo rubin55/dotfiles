@@ -146,7 +146,7 @@ url = "https://mirror.openshift.com/pub/openshift-v4/clients/pipelines/"
 
 [passmark-performancetest-bin]
 source = "regex"
-regex = ", (v\\d+\\.\\d+ Build \\d+), "
+regex = ", [Vv](\\d+\\.\\d+ Build \\d+)"
 url = "https://www.passmark.com/products/pt_linux/download.php"
 from_pattern = " Build "
 to_pattern = "."

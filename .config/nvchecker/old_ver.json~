@@ -1,6 +1,9 @@
 {
   "version": 2,
   "data": {
+    "ares-commander": {
+      "version": "2027.2.1.3142"
+    },
     "cdesktopenv": {
       "version": "2.5.3",
       "gitref": "refs/tags/2.5.3",
@@ -106,12 +109,11 @@
       "revision_creation_time": "2023-06-11T08:04:30Z"
     },
     "momw-tools-pack-bin": {
-      "version": "1.59",
-      "gitref": "refs/tags/1.59",
-      "revision": "fe1ab0468b308b158f03b3d887cf2f6572720f0b",
-      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.59",
-      "creation_time": "2026-11-11T06:30:58.000Z",
-      "revision_creation_time": "2026-11-10T23:30:58.000-07:00"
+      "version": "1.60",
+      "gitref": "refs/tags/1.60",
+      "revision": "b8607d2633bc8f7155047f97e6b16dcb3671dacb",
+      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.60",
+      "revision_creation_time": "2026-12-01T19:25:47.000+00:00"
     },
     "moonlight-qt": {
       "version": "v6.2.0",
@@ -145,7 +147,7 @@
       "version": "1.20.0"
     },
     "passmark-performancetest-bin": {
-      "version": "v11.0.1004"
+      "version": "12.0.17545"
     },
     "pragmatapro-fonts": {
       "version": "0.904"
@@ -248,17 +250,20 @@
       "creation_time": "2026-11-24T17:18:40Z"
     },
     "svelte-language-server": {
-      "version": "svelte-language-server@0.18.6",
-      "gitref": "refs/tags/svelte-language-server@0.18.6",
-      "revision": "68101d3abda149e27475fc16525ed09da67c8f2a",
-      "url": "https://github.com/sveltejs/language-tools/releases/tag/svelte-language-server@0.18.6",
-      "revision_creation_time": "2026-11-01T18:03:06Z"
+      "version": "typescript-svelte-plugin@0.3.53",
+      "gitref": "refs/tags/typescript-svelte-plugin@0.3.53",
+      "revision": "cd89d16e8ce49bbef39be986635ee1f1e4b93b61",
+      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.53",
+      "revision_creation_time": "2026-11-30T22:00:03Z"
     },
     "tvpaint-professional": {
       "version": "12.1.1"
     },
+    "vbcc": {
+      "version": "20260111"
+    },
     "wibu-codemeter": {
-      "version": "9.10.8178.501"
+      "version": "9.10.8197.502"
     },
     "winexe": {
       "version": "4.25.1"
