@@ -72,36 +72,6 @@ name = "claude-haiku-5-5"
 aliases = ["anthropic.claude-haiku-5-5", "databricks-claude-haiku-5-5"]
 
 [[models]]
-name = "deepseek-v4-pro-0813"
-aliases = ["databricks-deepseek-v4-pro-0813", "deepseek-v4-pro-ga-260813"]
-scores = { artificial-analysis = "deepseek-v4-pro" }
-
-[[models]]
-name = "deepseek-v4.1-flash-1017"
-aliases = ["deepseek-v4p1-flash-1017", "deepseek-v4.1-flash-free"]
-
-[[models]]
-name = "gemini-4-neon"
-aliases = ["databricks-gemini-4-neon"]
-
-[[models]]
-name = "gemini-4-carbon"
-aliases = ["databricks-gemini-4-carbon"]
-
-[[models]]
-[[models]]
-name = "gemini-4-hydrogen"
-aliases = ["databricks-gemini-4-hydrogen"]
-
-[[models]]
-name = "glm-5.3"
-aliases = ["databricks-glm-5-3", "glm-5p3", "zai-glm-5-3"]
-
-[[models]]
-name = "glm-5.3-flash"
-aliases = ["databricks-glm-5-3-flash", "glm-5p3-flash", "zai-glm-5-3-flash", "glm-5.3-flash-free"]
-
-[[models]]
 name = "gpt-6.2-astra"
 aliases = ["databricks-gpt-6.2-astra", "openai.gpt-6.2-astra"]
 
@@ -118,23 +88,20 @@ name = "gpt-6-luna"
 aliases = ["databricks-gpt-6-luna", "openai.gpt-6-luna"]
 
 [[models]]
+name = "gemini-4-neon"
+aliases = ["databricks-gemini-4-neon"]
+
+[[models]]
+name = "gemini-4-carbon"
+aliases = ["databricks-gemini-4-carbon"]
+
+[[models]]
+name = "gemini-4-hydrogen"
+aliases = ["databricks-gemini-4-hydrogen"]
+
+[[models]]
 name = "grok-4.7"
 aliases = ["databricks-grok-4-7", "xai.grok-4.7"]
-
-[[models]]
-name = "kimi-k3.1-pro"
-aliases = ["databricks-kimi-k3-1-pro", "moonshotai.kimi-k3.1-pro"]
-
-[[models]]
-name = "mimo-v2.6-pro"
-
-[[models]]
-name = "mimo-v2.6-flash"
-aliases = ["mimo-v2.6-flash-free"]
-
-[[models]]
-name = "mistral-large-4"
-aliases = ["mistral-large-4-0"]
 
 [[models]]
 name = "muse-wonder-1.0"
@@ -144,6 +111,24 @@ scores = { artificial-analysis = "muse-wonder" }
 [[models]]
 name = "muse-spark-1.3"
 aliases = ["muse-spark-1.3-contributor", "muse-spark-1.3-contributor-free"]
+
+[[models]]
+name = "mistral-large-4"
+aliases = ["mistral-large-4-0"]
+
+[[models]]
+name = "glm-5.4"
+aliases = ["databricks-glm-5-4", "glm-5p4", "zai-glm-5-4"]
+
+[[models]]
+name = "kimi-k3.1-pro"
+aliases = ["databricks-kimi-k3-1-pro", "moonshotai.kimi-k3.1-pro"]
+
+[[models]]
+name = "mimo-v2.6-pro"
+
+[[models]]
+name = "minimax-m4"
 
 [[models]]
 name = "qwen4-max"
@@ -157,5 +142,6 @@ name = "hy4"
 scores = { artificial-analysis = "tencent-hy4" }
 
 [[models]]
-name = "hy4-flash"
-aliases = ["hy4-flash-free"]
+name = "deepseek-v4.1-flash-1017"
+aliases = ["deepseek-v4p1-flash-1017", "deepseek-v4.1-flash-free"]
+
