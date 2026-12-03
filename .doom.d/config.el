@@ -87,7 +87,6 @@ Doom's toggle removes all projects but the current one."
 (setq projectile-project-search-path
       '(("~/Documents/Rubin/Courses" . 1)
         ("~/Documents/Rubin/Exercism" . 2)
-        ("~/Documents/Rubin/Notes" . 0)
         ("~/Documents/Rubin/Skills" . 0)
         ("~/Source" . 3)))
 (setq magit-repository-directories projectile-project-search-path)

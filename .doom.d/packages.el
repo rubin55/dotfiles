@@ -65,3 +65,7 @@
 
 ;; Treemacs uses the doom-themes icon theme; see after/treemacs.el.
 (package! treemacs-nerd-icons :disable t)
+
+;; Work around inverted Emacs version check in :os tty packages.el.
+(when (< emacs-major-version 32)
+  (package! kkp :pin "f6e9f8166995591a3ac1f62c79deebe93865ac49"))
