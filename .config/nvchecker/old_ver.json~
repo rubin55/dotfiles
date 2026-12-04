@@ -10,16 +10,16 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.66",
-      "gitref": "refs/tags/v0.7.66",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.66",
-      "creation_time": "2026-11-27T12:37:06Z"
+      "version": "v0.7.67",
+      "gitref": "refs/tags/v0.7.67",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.67",
+      "creation_time": "2026-12-02T14:36:46Z"
     },
     "ctranslate2": {
-      "version": "v4.9.1",
-      "gitref": "refs/tags/v4.9.1",
-      "url": "https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.1",
-      "creation_time": "2026-11-22T10:06:53Z"
+      "version": "v4.9.2",
+      "gitref": "refs/tags/v4.9.2",
+      "url": "https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.2",
+      "creation_time": "2026-12-04T14:08:55Z"
     },
     "ctranslate2-cuda": {
       "version": "v4.8.2",
@@ -238,10 +238,10 @@
       "creation_time": "2025-12-15T21:40:14Z"
     },
     "scheme-langserver": {
-      "version": "2.2.0",
-      "gitref": "refs/tags/2.2.0",
-      "url": "https://github.com/ufo5260987423/scheme-langserver/releases/tag/2.2.0",
-      "creation_time": "2026-11-06T05:35:34Z"
+      "version": "2.3.0",
+      "gitref": "refs/tags/2.3.0",
+      "url": "https://github.com/ufo5260987423/scheme-langserver/releases/tag/2.3.0",
+      "creation_time": "2026-12-04T06:12:39Z"
     },
     "sonarqube-cli": {
       "version": "1.13.1.18209",
