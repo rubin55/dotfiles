@@ -191,11 +191,11 @@
       "revision_creation_time": "2025-07-07T21:07:13Z"
     },
     "ruby-rubocop-yard": {
-      "version": "1.4.0",
-      "gitref": "refs/tags/v1.4.0",
-      "revision": "963769cc7f686d94976d9b82db1dce379c93605e",
-      "url": "https://github.com/ksss/rubocop-yard/releases/tag/v1.4.0",
-      "revision_creation_time": "2026-11-14T10:49:53+09:00"
+      "version": "1.5.0",
+      "gitref": "refs/tags/v1.5.0",
+      "revision": "b9b6fb5c36e242c7958bfc3d0485ca62d04e5c85",
+      "url": "https://github.com/ksss/rubocop-yard/releases/tag/v1.5.0",
+      "revision_creation_time": "2026-12-07T13:42:36+09:00"
     },
     "ruby-solargraph": {
       "version": "v0.62.2",

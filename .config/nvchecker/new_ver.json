@@ -238,10 +238,10 @@
       "creation_time": "2026-12-04T06:12:39Z"
     },
     "sonarqube-cli": {
-      "version": "1.13.1.18209",
-      "gitref": "refs/tags/1.13.1.18209",
-      "url": "https://github.com/SonarSource/sonarqube-cli/releases/tag/1.13.1.18209",
-      "creation_time": "2026-11-24T17:18:40Z"
+      "version": "1.14.0.18819",
+      "gitref": "refs/tags/1.14.0.18819",
+      "url": "https://github.com/SonarSource/sonarqube-cli/releases/tag/1.14.0.18819",
+      "creation_time": "2026-12-07T15:44:35Z"
     },
     "svelte-language-server": {
       "version": "typescript-svelte-plugin@0.3.53",

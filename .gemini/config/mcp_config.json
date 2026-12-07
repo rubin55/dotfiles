@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "Computer": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/usr/bin/computer-use-linux",
+      "disabled": true
+    },
+    "Emacs": {
+      "command": "/home/rubin/Source/Rubin/scripts/python/emacs-mcp-server.py",
+      "disabled": true
+    },
+    "Figma": {
+      "disabled": true,
+      "serverUrl": "https://mcp.figma.com/mcp"
+    },
+    "Neovim": {
+      "command": "/usr/bin/nvim-mcp",
+      "disabled": true
+    },
+    "Wolfram": {
+      "args": [
+        "-run",
+        "PacletSymbol[\"Wolfram/AgentTools\",\"Wolfram`AgentTools`StartMCPServer\"][]",
+        "-noinit",
+        "-noprompt"
+      ],
+      "command": "/opt/wolfram/Executables/wolfram",
+      "disabled": true,
+      "env": {
+        "MCP_SERVER_NAME": "WolframLanguage",
+        "WOLFRAM_BASE": "/opt/wolfram",
+        "WOLFRAM_LOCALBASE": "/home/rubin/.Wolfram/Objects",
+        "WOLFRAM_USERBASE": "/home/rubin/.Wolfram"
+      }
+    }
+  }
+}
