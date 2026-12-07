@@ -46,7 +46,7 @@
       "creation_time": "2026-03-23T22:32:30Z"
     },
     "ghcup-hs": {
-      "version": "0.2.7.0"
+      "version": "0.2.7.1"
     },
     "gnome-shell-extension-tiling-shell": {
       "version": "18.0",
@@ -173,8 +173,8 @@
       "version": "v4.0.34"
     },
     "retro68": {
-      "version": "a4a389c41e90b1095a40ccf13f28678b6cfbba86",
-      "revision": "a4a389c41e90b1095a40ccf13f28678b6cfbba86"
+      "version": "64893d42abe4d4b0ea0285786616a12d38d62843",
+      "revision": "64893d42abe4d4b0ea0285786616a12d38d62843"
     },
     "ruby-commander": {
       "version": "v6.0.0",
@@ -191,11 +191,11 @@
       "revision_creation_time": "2025-07-07T21:07:13Z"
     },
     "ruby-rubocop-yard": {
-      "version": "1.4.0",
-      "gitref": "refs/tags/v1.4.0",
-      "revision": "963769cc7f686d94976d9b82db1dce379c93605e",
-      "url": "https://github.com/ksss/rubocop-yard/releases/tag/v1.4.0",
-      "revision_creation_time": "2026-11-14T10:49:53+09:00"
+      "version": "1.5.0",
+      "gitref": "refs/tags/v1.5.0",
+      "revision": "b9b6fb5c36e242c7958bfc3d0485ca62d04e5c85",
+      "url": "https://github.com/ksss/rubocop-yard/releases/tag/v1.5.0",
+      "revision_creation_time": "2026-12-07T13:42:36+09:00"
     },
     "ruby-solargraph": {
       "version": "v0.62.2",

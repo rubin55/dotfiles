@@ -46,7 +46,7 @@
       "creation_time": "2026-03-23T22:32:30Z"
     },
     "ghcup-hs": {
-      "version": "0.2.6.2"
+      "version": "0.2.7.1"
     },
     "gnome-shell-extension-tiling-shell": {
       "version": "18.0",
@@ -173,8 +173,8 @@
       "version": "v4.0.34"
     },
     "retro68": {
-      "version": "a4a389c41e90b1095a40ccf13f28678b6cfbba86",
-      "revision": "a4a389c41e90b1095a40ccf13f28678b6cfbba86"
+      "version": "64893d42abe4d4b0ea0285786616a12d38d62843",
+      "revision": "64893d42abe4d4b0ea0285786616a12d38d62843"
     },
     "ruby-commander": {
       "version": "v6.0.0",
