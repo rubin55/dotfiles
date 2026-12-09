@@ -90,6 +90,7 @@ aliases = ["databricks-gemini-4-neon"]
 
 [[models]]
 name = "glm-5.3-flash"
+aliases = ["databricks-glm-5-3-flash", "glm-5.3-flash-free", "glm-5p3-flash", "zai-glm-5-3-flash"]
 
 [[models]]
 name = "glm-5.4"
@@ -128,6 +129,10 @@ name = "minimax-m4"
 [[models]]
 name = "mistral-large-4"
 aliases = ["mistral-large-4-0"]
+
+[[models]]
+name = "muse-ember-1.1"
+aliases = ["muse-ember-1.1-free"]
 
 [[models]]
 name = "muse-spark-1.3"
