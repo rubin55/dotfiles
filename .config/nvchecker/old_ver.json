@@ -28,10 +28,10 @@
       "creation_time": "2026-08-31T19:11:59Z"
     },
     "dev-proxy": {
-      "version": "v4.0.0",
-      "gitref": "refs/tags/v4.0.0",
-      "url": "https://github.com/dotnet/dev-proxy/releases/tag/v4.0.0",
-      "creation_time": "2026-10-29T09:42:46Z"
+      "version": "v4.1.0",
+      "gitref": "refs/tags/v4.1.0",
+      "url": "https://github.com/dotnet/dev-proxy/releases/tag/v4.1.0",
+      "creation_time": "2026-12-09T08:55:13Z"
     },
     "fsautocomplete": {
       "version": "v0.87.0",
@@ -157,10 +157,10 @@
       "url": "https://www.npmjs.com/package/prettier-plugin-java/v/2.12.0"
     },
     "pupdate": {
-      "version": "5.10.2",
-      "gitref": "refs/tags/5.10.2",
-      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.10.2",
-      "creation_time": "2026-11-19T03:10:27Z"
+      "version": "5.11.0",
+      "gitref": "refs/tags/5.11.0",
+      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.11.0",
+      "creation_time": "2026-12-09T04:26:15Z"
     },
     "pvsneslib": {
       "version": "4.8.0",
@@ -198,11 +198,11 @@
       "revision_creation_time": "2026-12-07T13:42:36+09:00"
     },
     "ruby-solargraph": {
-      "version": "v0.62.2",
-      "gitref": "refs/tags/v0.62.2",
-      "revision": "9d35285d2738ad5a06353a9056888f9091807fdc",
-      "url": "https://github.com/castwide/solargraph/releases/tag/v0.62.2",
-      "revision_creation_time": "2026-11-17T09:33:36-05:00"
+      "version": "v0.63.0",
+      "gitref": "refs/tags/v0.63.0",
+      "revision": "0d320c2372174497c226643f6b303a4355640e47",
+      "url": "https://github.com/castwide/solargraph/releases/tag/v0.63.0",
+      "revision_creation_time": "2026-12-09T08:41:05-05:00"
     },
     "ruby-sord": {
       "version": "7.1.0",
