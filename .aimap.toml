@@ -13,20 +13,10 @@ base_url = "https://data.benchlm.ai/v1"
 auth_keys = ["benchlm", "default-api-token"]
 
 [[model_providers]]
-name = "cortecs"
-base_url="https://api.cortecs.ai/v1"
-auth_keys = ["cortecs", "default-api-token"]
-
-[[model_providers]]
 name = "edenai"
 base_url="https://api.edenai.run/v3"
 auth_keys = ["edenai", "default-api-token"]
 balance_path = "https://api.edenai.run/v2/cost_management/credits/"
-
-[[model_providers]]
-name = "hetzner"
-base_url="https://inference.hetzner.com/v1"
-auth_keys = ["hetzner", "inference-token"]
 
 [[model_providers]]
 name = "neuralwatt"
@@ -141,7 +131,7 @@ aliases = ["muse-spark-1.3-contributor", "muse-spark-1.3-contributor-free"]
 [[models]]
 name = "muse-wonder-1.0"
 aliases = ["muse-wonder"]
-scores = { artificial-analysis = "muse-wonder" }
+scores = "muse-wonder"
 
 [[models]]
 name = "qwen3.8-27b"
@@ -164,4 +154,5 @@ name = "step-5"
 [[models]]
 name = "tencent-hy4"
 aliases = ["hy4"]
+scores = { benchlm = "hy4" }
 
