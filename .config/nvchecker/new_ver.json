@@ -10,10 +10,10 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.67",
-      "gitref": "refs/tags/v0.7.67",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.67",
-      "creation_time": "2026-12-02T14:36:46Z"
+      "version": "v0.7.68",
+      "gitref": "refs/tags/v0.7.68",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.68",
+      "creation_time": "2026-12-09T18:51:53Z"
     },
     "ctranslate2": {
       "version": "v4.9.2",
@@ -103,11 +103,11 @@
       "revision_creation_time": "2023-06-11T08:04:30Z"
     },
     "momw-tools-pack-bin": {
-      "version": "1.60",
-      "gitref": "refs/tags/1.60",
-      "revision": "b8607d2633bc8f7155047f97e6b16dcb3671dacb",
-      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.60",
-      "revision_creation_time": "2026-12-01T19:25:47.000+00:00"
+      "version": "1.61",
+      "gitref": "refs/tags/1.61",
+      "revision": "db2c72b0c3ed8899afa2da53a2a782959df0a9ba",
+      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.61",
+      "revision_creation_time": "2026-12-09T23:33:19.000+00:00"
     },
     "moonlight-qt": {
       "version": "v6.2.0",
@@ -151,10 +151,10 @@
       "url": "https://www.npmjs.com/package/prettier-plugin-java/v/2.12.0"
     },
     "pupdate": {
-      "version": "5.11.0",
-      "gitref": "refs/tags/5.11.0",
-      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.11.0",
-      "creation_time": "2026-12-09T04:26:15Z"
+      "version": "5.11.1",
+      "gitref": "refs/tags/5.11.1",
+      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.11.1",
+      "creation_time": "2026-12-09T19:51:25Z"
     },
     "pvsneslib": {
       "version": "4.8.0",
