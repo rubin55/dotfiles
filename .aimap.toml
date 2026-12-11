@@ -143,7 +143,7 @@ aliases = ["qwen3.8-flash"]
 
 [[models]]
 name = "qwen4-35b-a3b"
-aliases = ["qwen4-35b-a3b:tee"]
+aliases = ["qwen4-35b", "qwen4-35b-a3b:tee"]
 
 [[models]]
 name = "qwen4-max"
