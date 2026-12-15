@@ -18,6 +18,8 @@ Each result is a tag with class result__a. Its target URL is the url-encoded udd
 
 Each exec_command runs in its own sandbox process namespace. When the command ends, all of its processes are killed, including daemons and background jobs. To keep a server running, start it in the foreground in a persistent exec_command session, and use it from other commands.
 '''
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
 
 [analytics]
 enabled = false
@@ -88,6 +90,8 @@ dangerously_allow_all_unix_sockets = true
 [tui]
 terminal_title = []
 screen_reader_detection_done = true
+status_line = ["model-with-reasoning", "current-dir", "thread-name", "git-branch", "context-used", "five-hour-limit", "provider"]
+status_line_use_colors = true
 
 [tui.model_availability_nux]
 "gpt-6.1-sol" = 4
@@ -116,6 +120,6 @@ args = ["-run", 'PacletSymbol["Wolfram/AgentTools","Wolfram`AgentTools`StartMCPS
 
 [mcp_servers.Wolfram.env]
 MCP_SERVER_NAME = "WolframLanguage"
-WOLFRAM_BASE = "/usr/share/Wolfram"
+WOLFRAM_BASE = "/opt/wolfram"
 WOLFRAM_LOCALBASE = "/home/rubin/.Wolfram/Objects"
 WOLFRAM_USERBASE = "/home/rubin/.Wolfram"
