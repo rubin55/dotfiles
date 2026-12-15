@@ -2,7 +2,7 @@
 import = [
     "~/.config/alacritty/dark_theme.toml"
 ]
-
+# This is a comment. Propeller.
 [cursor]
 style = { shape = "Block", blinking = "Always" }
 
@@ -35,9 +35,8 @@ bindings = [
 [window]
 decorations = "Full"
 decorations_theme_variant = "Dark"
-dimensions = { columns = 132, lines = 43 }
+dimensions = { columns = 80, lines = 25 }
 opacity = 1.0
 
 [terminal]
-shell = "/home/rubin/Source/Rubin/scripts/shell/tmux-or-bash.sh"
-
+shell = "/usr/bin/bash"
