@@ -62,9 +62,8 @@ name = "claude-sonnet-5-5"
 aliases = ["anthropic.claude-sonnet-5-5", "databricks-claude-sonnet-5-5"]
 
 [[models]]
-name = "deepseek-v4.1-flash"
-aliases = ["deepseek-v4.1-flash-1017", "deepseek-v4p1-flash-1017", "deepseek-v4.1-flash-free"]
-scores = { artificial-analysis = "deepseek-v4.1-flash-1017" }
+name = "deepseek-v4.1-flash-1214"
+aliases = ["deepseek-v4.1-flash-1214-us", "deepseek-v4p1-flash-1214"]
 
 [[models]]
 name = "gemini-4-carbon"
@@ -95,8 +94,8 @@ name = "gpt-6.1-terra"
 aliases = ["databricks-gpt-6.1-terra", "openai.gpt-6.1-terra"]
 
 [[models]]
-name = "gpt-6.2-astra"
-aliases = ["databricks-gpt-6.2-astra", "openai.gpt-6.2-astra"]
+name = "gpt-6.3-astra"
+aliases = ["databricks-gpt-6.3-astra", "openai.gpt-6.3-astra"]
 
 [[models]]
 name = "gpt-6.2-sol"
