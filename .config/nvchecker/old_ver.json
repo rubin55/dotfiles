@@ -10,10 +10,10 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.69",
-      "gitref": "refs/tags/v0.7.69",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.69",
-      "creation_time": "2026-12-15T07:32:58Z"
+      "version": "v0.7.72",
+      "gitref": "refs/tags/v0.7.72",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.72",
+      "creation_time": "2026-12-15T12:47:08Z"
     },
     "ctranslate2": {
       "version": "v4.9.3",
@@ -34,10 +34,10 @@
       "creation_time": "2026-12-09T08:55:13Z"
     },
     "fsautocomplete": {
-      "version": "v0.88.0",
-      "gitref": "refs/tags/v0.88.0",
-      "url": "https://github.com/ionide/FsAutoComplete/releases/tag/v0.88.0",
-      "creation_time": "2026-12-14T12:28:31Z"
+      "version": "v0.88.1",
+      "gitref": "refs/tags/v0.88.1",
+      "url": "https://github.com/ionide/FsAutoComplete/releases/tag/v0.88.1",
+      "creation_time": "2026-12-15T14:14:40Z"
     },
     "gemrb": {
       "version": "v0.9.5",
@@ -229,7 +229,7 @@
       "creation_time": "2026-10-20T02:31:11Z"
     },
     "samba": {
-      "version": "2:4.25.1"
+      "version": "2:4.25.3"
     },
     "sbom-tool": {
       "version": "v4.1.5",
@@ -250,11 +250,11 @@
       "creation_time": "2026-12-07T15:44:35Z"
     },
     "svelte-language-server": {
-      "version": "typescript-svelte-plugin@0.3.54",
-      "gitref": "refs/tags/typescript-svelte-plugin@0.3.54",
-      "revision": "560a5787ae191c65fcc4b165b981ae37e3f01a8a",
-      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.54",
-      "revision_creation_time": "2026-12-11T20:29:48Z"
+      "version": "typescript-svelte-plugin@0.3.55",
+      "gitref": "refs/tags/typescript-svelte-plugin@0.3.55",
+      "revision": "226333210f5b4b806c379a0353c5e421b59f35d3",
+      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.55",
+      "revision_creation_time": "2026-12-15T09:37:17Z"
     },
     "tvpaint-professional": {
       "version": "12.1.1"
@@ -266,7 +266,7 @@
       "version": "9.10.8197.502"
     },
     "winexe": {
-      "version": "4.25.1"
+      "version": "4.25.3"
     },
     "wolfram": {
       "version": "15.0.1"
