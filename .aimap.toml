@@ -64,6 +64,7 @@ aliases = ["anthropic.claude-sonnet-5-5", "databricks-claude-sonnet-5-5"]
 [[models]]
 name = "deepseek-v4.1-flash-1214"
 aliases = ["deepseek-v4.1-flash-1214-us", "deepseek-v4p1-flash-1214"]
+scores = "deepseek-v4-1-flash"
 
 [[models]]
 name = "gemini-4-carbon"
