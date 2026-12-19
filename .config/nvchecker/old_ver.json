@@ -16,10 +16,10 @@
       "creation_time": "2026-12-15T12:47:08Z"
     },
     "ctranslate2": {
-      "version": "v4.9.3",
-      "gitref": "refs/tags/v4.9.3",
-      "url": "https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.3",
-      "creation_time": "2026-12-12T15:55:40Z"
+      "version": "v4.9.4",
+      "gitref": "refs/tags/v4.9.4",
+      "url": "https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.4",
+      "creation_time": "2026-12-17T21:44:07Z"
     },
     "ctranslate2-cuda": {
       "version": "v4.8.2",
@@ -34,10 +34,10 @@
       "creation_time": "2026-12-09T08:55:13Z"
     },
     "fsautocomplete": {
-      "version": "v0.88.1",
-      "gitref": "refs/tags/v0.88.1",
-      "url": "https://github.com/ionide/FsAutoComplete/releases/tag/v0.88.1",
-      "creation_time": "2026-12-15T14:14:40Z"
+      "version": "v0.88.3",
+      "gitref": "refs/tags/v0.88.3",
+      "url": "https://github.com/ionide/FsAutoComplete/releases/tag/v0.88.3",
+      "creation_time": "2026-12-18T00:09:32Z"
     },
     "gemrb": {
       "version": "v0.9.5",
@@ -70,10 +70,10 @@
       "version": "26.3.5"
     },
     "jdk25-openj9-bin": {
-      "version": "jdk-25.0.5.0",
-      "gitref": "refs/tags/jdk-25.0.5.0",
-      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/tag/jdk-25.0.5.0",
-      "creation_time": "2026-10-28T17:57:24Z"
+      "version": "jdk-25.0.5.10",
+      "gitref": "refs/tags/jdk-25.0.5.10",
+      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/tag/jdk-25.0.5.10",
+      "creation_time": "2026-12-17T16:21:14Z"
     },
     "jsonpath-python": {
       "version": "1.1.6",
@@ -88,18 +88,18 @@
       "creation_time": "2022-03-14T05:38:50Z"
     },
     "maki": {
-      "version": "v0.7.4",
-      "gitref": "refs/tags/v0.7.4",
-      "revision": "56df5dbb76eda44e389b6cc9c199cbd66830697f",
-      "url": "https://github.com/tontinton/maki/releases/tag/v0.7.4",
-      "revision_creation_time": "2026-11-27T12:57:32Z"
+      "version": "v0.8.0",
+      "gitref": "refs/tags/v0.8.0",
+      "revision": "fb9969ae9d2214f92b01afb2b0e40c80c3e0a186",
+      "url": "https://github.com/tontinton/maki/releases/tag/v0.8.0",
+      "revision_creation_time": "2026-12-17T22:51:37Z"
     },
     "marksman": {
-      "version": "2026-02-08",
-      "gitref": "refs/tags/2026-02-08",
-      "revision": "4340227338f8d2b369bf38d19f029f1effb532f6",
-      "url": "https://github.com/artempyanykh/marksman/releases/tag/2026-02-08",
-      "revision_creation_time": "2026-02-08T20:52:58Z"
+      "version": "2026-12-18",
+      "gitref": "refs/tags/2026-12-18",
+      "revision": "80470b0bec81967b1ff5cb9486cbb07b61fc38e5",
+      "url": "https://github.com/artempyanykh/marksman/releases/tag/2026-12-18",
+      "revision_creation_time": "2026-12-18T23:46:27Z"
     },
     "marsdev": {
       "version": "v1.0.0-rc1",
@@ -109,11 +109,11 @@
       "revision_creation_time": "2023-06-11T08:04:30Z"
     },
     "momw-tools-pack-bin": {
-      "version": "1.61",
-      "gitref": "refs/tags/1.61",
-      "revision": "db2c72b0c3ed8899afa2da53a2a782959df0a9ba",
-      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.61",
-      "revision_creation_time": "2026-12-09T23:33:19.000+00:00"
+      "version": "1.62",
+      "gitref": "refs/tags/1.62",
+      "revision": "364e6e52f88e8bf720b7851ac003062534ad625d",
+      "url": "https://gitlab.com/modding-openmw/momw-tools-pack/-/tags/1.62",
+      "revision_creation_time": "2026-12-17T00:36:02.000+00:00"
     },
     "moonlight-qt": {
       "version": "v6.2.0",
@@ -138,7 +138,7 @@
       "revision_creation_time": "2025-12-03T21:52:46+08:00"
     },
     "openshift-codeready-bin": {
-      "version": "2.65.0"
+      "version": "2.66.0"
     },
     "openshift-developer-bin": {
       "version": "v3.16.1"
@@ -147,7 +147,7 @@
       "version": "1.20.0"
     },
     "passmark-performancetest-bin": {
-      "version": "12.0.17543"
+      "version": "12.0.17696"
     },
     "pragmatapro-fonts": {
       "version": "0.904"
@@ -157,10 +157,10 @@
       "url": "https://www.npmjs.com/package/prettier-plugin-java/v/2.12.0"
     },
     "pupdate": {
-      "version": "5.12.1",
-      "gitref": "refs/tags/5.12.1",
-      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.12.1",
-      "creation_time": "2026-12-15T01:35:18Z"
+      "version": "5.12.2",
+      "gitref": "refs/tags/5.12.2",
+      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.12.2",
+      "creation_time": "2026-12-19T12:01:25Z"
     },
     "pvsneslib": {
       "version": "4.8.0",
@@ -229,7 +229,7 @@
       "creation_time": "2026-10-20T02:31:11Z"
     },
     "samba": {
-      "version": "2:4.25.3"
+      "version": "2:4.25.4"
     },
     "sbom-tool": {
       "version": "v4.1.5",
@@ -250,11 +250,11 @@
       "creation_time": "2026-12-07T15:44:35Z"
     },
     "svelte-language-server": {
-      "version": "typescript-svelte-plugin@0.3.55",
-      "gitref": "refs/tags/typescript-svelte-plugin@0.3.55",
-      "revision": "226333210f5b4b806c379a0353c5e421b59f35d3",
-      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.55",
-      "revision_creation_time": "2026-12-15T09:37:17Z"
+      "version": "typescript-svelte-plugin@0.3.56",
+      "gitref": "refs/tags/typescript-svelte-plugin@0.3.56",
+      "revision": "6a0caf88ea8608671212577d98440460b9b13030",
+      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.56",
+      "revision_creation_time": "2026-12-17T18:19:06Z"
     },
     "tvpaint-professional": {
       "version": "12.1.1"
@@ -266,7 +266,7 @@
       "version": "9.10.8197.502"
     },
     "winexe": {
-      "version": "4.25.3"
+      "version": "4.25.4"
     },
     "wolfram": {
       "version": "15.0.1"
