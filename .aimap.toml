@@ -47,68 +47,57 @@ auth_keys = ["orcarouter", "default-api-token"]
 
 [[models]]
 name = "claude-fable-5-2"
-aliases = ["anthropic.claude-fable-5-2", "databricks-claude-fable-5-2"]
 
 [[models]]
 name = "claude-haiku-5-5"
-aliases = ["anthropic.claude-haiku-5-5", "databricks-claude-haiku-5-5"]
 
 [[models]]
 name = "claude-opus-5-5"
-aliases = ["anthropic.claude-opus-5-5", "databricks-claude-opus-5-5"]
 
 [[models]]
 name = "claude-sonnet-5-5"
-aliases = ["anthropic.claude-sonnet-5-5", "databricks-claude-sonnet-5-5"]
 
 [[models]]
 name = "deepseek-v4.1-flash-1214"
-aliases = ["deepseek-v4.1-flash-1214-us", "deepseek-v4p1-flash-1214"]
+aliases = ["deepseek-v4.1-flash-1214-free", "deepseek-v4.1-flash-free"]
 scores = "deepseek-v4-1-flash"
 
 [[models]]
 name = "gemini-4-carbon"
-aliases = ["databricks-gemini-4-carbon"]
 
 [[models]]
 name = "gemini-4-hydrogen"
-aliases = ["databricks-gemini-4-hydrogen"]
 
 [[models]]
 name = "gemini-4-neon"
-aliases = ["databricks-gemini-4-neon"]
+
+[[models]]
+name = "gemini-helium"
 
 [[models]]
 name = "glm-5.3-flash"
-aliases = ["databricks-glm-5-3-flash", "glm-5.3-flash-free", "glm-5p3-flash", "zai-glm-5-3-flash"]
+aliases = ["glm-5.3-flash-free"]
 
 [[models]]
 name = "glm-5.4"
-aliases = ["databricks-glm-5-4", "glm-5p4", "zai-glm-5-4"]
 
 [[models]]
 name = "gpt-6-luna"
-aliases = ["databricks-gpt-6-luna", "openai.gpt-6-luna"]
 
 [[models]]
 name = "gpt-6.1-terra"
-aliases = ["databricks-gpt-6.1-terra", "openai.gpt-6.1-terra"]
 
 [[models]]
 name = "gpt-6.3-astra"
-aliases = ["databricks-gpt-6.3-astra", "openai.gpt-6.3-astra"]
 
 [[models]]
 name = "gpt-6.2-sol"
-aliases = ["databricks-gpt-6.2-sol", "openai.gpt-6.2-sol"]
 
 [[models]]
 name = "grok-4.7"
-aliases = ["databricks-grok-4-7", "xai.grok-4.7"]
 
 [[models]]
 name = "kimi-k3.1-pro"
-aliases = ["databricks-kimi-k3-1-pro", "moonshotai.kimi-k3.1-pro"]
 
 [[models]]
 name = "mimo-v2.6-pro"
@@ -117,16 +106,20 @@ name = "mimo-v2.6-pro"
 name = "minimax-m4"
 
 [[models]]
-name = "mistral-large-4"
-aliases = ["mistral-large-4-0"]
+name = "mistral-5-flash"
+scores = "mistral-5-0-flash"
+
+[[models]]
+name = "mistral-5-nano"
+scores = "mistral-5-0-nano"
 
 [[models]]
 name = "muse-ember-1.1"
 aliases = ["muse-ember-1.1-free"]
 
 [[models]]
-name = "muse-spark-1.3"
-aliases = ["muse-spark-1.3-contributor", "muse-spark-1.3-contributor-free"]
+name = "muse-glimmer-1.5"
+aliases = ["muse-glimmer-1.5-30b"]
 
 [[models]]
 name = "muse-wonder-1.0"
@@ -134,22 +127,11 @@ aliases = ["muse-wonder"]
 scores = "muse-wonder"
 
 [[models]]
-name = "qwen3.8-27b"
-aliases = ["qwen3.8-27b:free"]
-
-[[models]]
-name = "qwen3.8-flash-next"
-aliases = ["qwen3.8-flash"]
-
-[[models]]
 name = "qwen4-35b-a3b"
 aliases = ["qwen4-35b", "qwen4-35b-a3b:tee"]
 
 [[models]]
 name = "qwen4-max"
-
-[[models]]
-name = "step-5"
 
 [[models]]
 name = "tencent-hy4"
