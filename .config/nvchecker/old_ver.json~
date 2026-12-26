@@ -229,7 +229,7 @@
       "creation_time": "2026-10-20T02:31:11Z"
     },
     "samba": {
-      "version": "2:4.25.3"
+      "version": "2:4.25.4"
     },
     "sbom-tool": {
       "version": "v4.1.5",
@@ -250,11 +250,11 @@
       "creation_time": "2026-12-07T15:44:35Z"
     },
     "svelte-language-server": {
-      "version": "typescript-svelte-plugin@0.3.56",
-      "gitref": "refs/tags/typescript-svelte-plugin@0.3.56",
-      "revision": "6a0caf88ea8608671212577d98440460b9b13030",
-      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.56",
-      "revision_creation_time": "2026-12-17T18:19:06Z"
+      "version": "@sveltejs/ts-content-mapper@0.2.2",
+      "gitref": "refs/tags/@sveltejs/ts-content-mapper@0.2.2",
+      "revision": "8c052363cf3953ba607ea0a04c653f71f8a6b4e0",
+      "url": "https://github.com/sveltejs/language-tools/releases/tag/@sveltejs/ts-content-mapper@0.2.2",
+      "revision_creation_time": "2026-12-21T22:22:15Z"
     },
     "tvpaint-professional": {
       "version": "12.1.1"
@@ -266,7 +266,7 @@
       "version": "9.10.8197.502"
     },
     "winexe": {
-      "version": "4.25.3"
+      "version": "4.25.4"
     },
     "wolfram": {
       "version": "15.0.1"

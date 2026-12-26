@@ -10,10 +10,10 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.72",
-      "gitref": "refs/tags/v0.7.72",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.72",
-      "creation_time": "2026-12-15T12:47:08Z"
+      "version": "v0.7.73",
+      "gitref": "refs/tags/v0.7.73",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.73",
+      "creation_time": "2026-12-20T18:33:43Z"
     },
     "ctranslate2": {
       "version": "v4.9.4",
@@ -82,11 +82,11 @@
       "creation_time": "2022-03-14T05:38:50Z"
     },
     "maki": {
-      "version": "v0.8.0",
-      "gitref": "refs/tags/v0.8.0",
-      "revision": "fb9969ae9d2214f92b01afb2b0e40c80c3e0a186",
-      "url": "https://github.com/tontinton/maki/releases/tag/v0.8.0",
-      "revision_creation_time": "2026-12-17T22:51:37Z"
+      "version": "v0.8.2",
+      "gitref": "refs/tags/v0.8.2",
+      "revision": "095986693ec8ecf634de71795413889d16191aa0",
+      "url": "https://github.com/tontinton/maki/releases/tag/v0.8.2",
+      "revision_creation_time": "2026-12-22T12:25:25Z"
     },
     "marksman": {
       "version": "2026-12-18",
@@ -238,17 +238,17 @@
       "creation_time": "2026-12-04T06:12:39Z"
     },
     "sonarqube-cli": {
-      "version": "1.14.0.18819",
-      "gitref": "refs/tags/1.14.0.18819",
-      "url": "https://github.com/SonarSource/sonarqube-cli/releases/tag/1.14.0.18819",
-      "creation_time": "2026-12-07T15:44:35Z"
+      "version": "1.15.0.19232",
+      "gitref": "refs/tags/1.15.0.19232",
+      "url": "https://github.com/SonarSource/sonarqube-cli/releases/tag/1.15.0.19232",
+      "creation_time": "2026-12-21T10:22:34Z"
     },
     "svelte-language-server": {
-      "version": "typescript-svelte-plugin@0.3.56",
-      "gitref": "refs/tags/typescript-svelte-plugin@0.3.56",
-      "revision": "6a0caf88ea8608671212577d98440460b9b13030",
-      "url": "https://github.com/sveltejs/language-tools/releases/tag/typescript-svelte-plugin@0.3.56",
-      "revision_creation_time": "2026-12-17T18:19:06Z"
+      "version": "@sveltejs/ts-content-mapper@0.2.2",
+      "gitref": "refs/tags/@sveltejs/ts-content-mapper@0.2.2",
+      "revision": "8c052363cf3953ba607ea0a04c653f71f8a6b4e0",
+      "url": "https://github.com/sveltejs/language-tools/releases/tag/@sveltejs/ts-content-mapper@0.2.2",
+      "revision_creation_time": "2026-12-21T22:22:15Z"
     },
     "tvpaint-professional": {
       "version": "12.1.1"

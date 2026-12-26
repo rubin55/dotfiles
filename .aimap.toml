@@ -131,7 +131,7 @@ scores = "muse-wonder"
 
 [[models]]
 name = "qwen4-35b-a3b"
-aliases = ["qwen4-35b", "qwen4-35b-a3b:tee"]
+aliases = ["qwen4-35b"]
 
 [[models]]
 name = "qwen4-max"
@@ -141,3 +141,7 @@ name = "tencent-hy4"
 aliases = ["hy4"]
 scores = { benchlm = "hy4" }
 
+[[models]]
+name = "tencent/hy4.1-flash"
+aliases = ["hy4.1-flash", "hy4-flash-free"]
+scores = { benchlm = "hy4-1-flash" }
