@@ -88,11 +88,11 @@
       "creation_time": "2022-03-14T05:38:50Z"
     },
     "maki": {
-      "version": "v0.8.2",
-      "gitref": "refs/tags/v0.8.2",
-      "revision": "095986693ec8ecf634de71795413889d16191aa0",
-      "url": "https://github.com/tontinton/maki/releases/tag/v0.8.2",
-      "revision_creation_time": "2026-12-22T12:25:25Z"
+      "version": "v0.8.3",
+      "gitref": "refs/tags/v0.8.3",
+      "revision": "7fa6d0353e565dd2aa469bcc51d71e11a16571a6",
+      "url": "https://github.com/tontinton/maki/releases/tag/v0.8.3",
+      "revision_creation_time": "2026-12-26T21:14:21Z"
     },
     "marksman": {
       "version": "2026-12-18",
