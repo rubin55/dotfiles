@@ -1,0 +1,55 @@
+directory: ~/Music/Collection
+library: ~/.config/beets/library.db
+
+pluginpath:
+  - ~/.config/beets/plugins
+
+plugins:
+  - musicbrainz
+  - fetchart
+  - inline
+  - fix_va
+
+musicbrainz:
+  host: 172.17.1.16:5000
+  https: no
+  ratelimit: 50
+  ratelimit_interval: 1.0
+  search_limit: 5
+
+original_date: yes
+per_disc_numbering: yes
+artist_credit: yes
+
+import:
+  write: yes
+  copy: no
+  move: yes
+  duplicate_action: skip
+  log: ~/.config/beets/import.log
+
+fetchart:
+  sources:
+    - filesystem
+    - coverart
+
+item_fields:
+  disc_prefix: "f'{disc}-' if disctotal > 1 else ''"
+
+replace:
+  '[\\/]': _
+  '^\.': _
+  '\.$': ''
+  '\?': ''
+  ':\s+': ' - '
+  ':': '-'
+  '[<>\|"\*]': _
+  '[\x00-\x1f]': _
+  '^-': _
+  '\s+$': ''
+  '^\s+': ''
+
+paths:
+  default: $albumartist/$album%aunique{}/$disc_prefix$track $title
+  singleton: Non-Album/$artist/$title
+  comp: Compilations/$album%aunique{}/$disc_prefix$track $title

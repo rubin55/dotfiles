@@ -4,6 +4,9 @@
 .doom.d/snippets
 .profile.d/local-*
 .config/nvchecker/keys.toml
+.config/beets/state.pickle
+.config/beets/import.log
+.config/beets/plugins/__pycache__/
 
 !.codex
 !.claude
