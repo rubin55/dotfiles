@@ -10,10 +10,10 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.77",
-      "gitref": "refs/tags/v0.7.77",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.77",
-      "creation_time": "2026-12-25T16:24:00Z"
+      "version": "v0.7.78",
+      "gitref": "refs/tags/v0.7.78",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.78",
+      "creation_time": "2026-12-29T16:59:47Z"
     },
     "ctranslate2": {
       "version": "v4.9.5",
@@ -40,10 +40,10 @@
       "creation_time": "2026-12-18T00:09:32Z"
     },
     "gemrb": {
-      "version": "v0.9.5",
-      "gitref": "refs/tags/v0.9.5",
-      "url": "https://github.com/gemrb/gemrb/releases/tag/v0.9.5",
-      "creation_time": "2026-03-23T22:32:30Z"
+      "version": "v0.9.6",
+      "gitref": "refs/tags/v0.9.6",
+      "url": "https://github.com/gemrb/gemrb/releases/tag/v0.9.6",
+      "creation_time": "2026-12-27T16:22:58Z"
     },
     "ghcup-hs": {
       "version": "0.2.7.1"
@@ -157,10 +157,10 @@
       "url": "https://www.npmjs.com/package/prettier-plugin-java/v/2.12.0"
     },
     "pupdate": {
-      "version": "5.12.2",
-      "gitref": "refs/tags/5.12.2",
-      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.12.2",
-      "creation_time": "2026-12-19T12:01:25Z"
+      "version": "5.14.0",
+      "gitref": "refs/tags/5.14.0",
+      "url": "https://github.com/mattpannella/pupdate/releases/tag/5.14.0",
+      "creation_time": "2026-12-28T02:48:50Z"
     },
     "pvsneslib": {
       "version": "4.8.0",
