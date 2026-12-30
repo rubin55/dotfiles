@@ -16,7 +16,7 @@ auth_keys = ["benchlm", "default-api-token"]
 name = "edenai"
 base_url="https://api.edenai.run/v3"
 auth_keys = ["edenai", "default-api-token"]
-balance_path = "https://api.edenai.run/v2/cost_management/credits/"
+balance_path = "/credits"
 
 [[model_providers]]
 name = "neuralwatt"
