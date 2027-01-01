@@ -10,10 +10,10 @@
       "revision": "b3956bda93ff3d45b644c7bc6d55e0e01c9b9a74"
     },
     "computer-use-linux": {
-      "version": "v0.7.79",
-      "gitref": "refs/tags/v0.7.79",
-      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.79",
-      "creation_time": "2026-12-30T16:05:15Z"
+      "version": "v0.7.81",
+      "gitref": "refs/tags/v0.7.81",
+      "url": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.81",
+      "creation_time": "2026-12-30T23:02:35Z"
     },
     "ctranslate2": {
       "version": "v4.9.5",
@@ -192,11 +192,11 @@
       "revision_creation_time": "2026-12-07T13:42:36+09:00"
     },
     "ruby-solargraph": {
-      "version": "v0.63.0",
-      "gitref": "refs/tags/v0.63.0",
-      "revision": "0d320c2372174497c226643f6b303a4355640e47",
-      "url": "https://github.com/castwide/solargraph/releases/tag/v0.63.0",
-      "revision_creation_time": "2026-12-09T08:41:05-05:00"
+      "version": "v0.64.0",
+      "gitref": "refs/tags/v0.64.0",
+      "revision": "46a579bdd98f0c78d7d89d1a5bce9284ec7d55b7",
+      "url": "https://github.com/castwide/solargraph/releases/tag/v0.64.0",
+      "revision_creation_time": "2026-12-31T11:24:22-05:00"
     },
     "ruby-sord": {
       "version": "7.1.0",
