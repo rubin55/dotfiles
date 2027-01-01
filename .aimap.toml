@@ -94,7 +94,7 @@ name = "gpt-6.2-sol"
 name = "gpt-6.3-astra"
 
 [[models]]
-name = "grok-4.7"
+name = "grok-5"
 
 [[models]]
 name = "kimi-k3.1-pro"
